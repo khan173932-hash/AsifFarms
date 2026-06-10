@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Farms — Premium Luxury Mangoes | Taste the King of Fruits</title>
+  <meta name="description" content="Asif Farms grows the world's finest organic mangoes — Sindhri, Chaunsa and Anwar Ratol — hand-picked at dawn and delivered farm-fresh to your door. Order on WhatsApp today." />
+  <meta name="keywords" content="premium mangoes, organic mangoes, Sindhri, Chaunsa, Anwar Ratol, luxury fruit, Asif Farms, buy mangoes online" />
+  <meta name="author" content="Asif Farms" />
+  <meta property="og:title" content="Asif Farms — Taste the King of Fruits" />
+  <meta property="og:description" content="Hand-picked, sun-ripened, 100% organic premium mangoes delivered fresh from our orchards." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Asif Farms",
+    "description": "Premium organic mango orchards. Sindhri, Chaunsa and Anwar Ratol mangoes delivered farm-fresh.",
+    "telephone": "+92-348-8255345",
+    "address": { "@type": "PostalAddress", "addressLocality": "Rahim Yar Khan", "addressRegion": "Punjab", "addressCountry": "PK" },
+    "sameAs": ["https://instagram.com/asiffarms", "https://facebook.com/asiffarms"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ══════════ SVG DEFS (reusable mango artwork) ══════════ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="mangoBody" cx="38%" cy="32%" r="85%">
+        <stop offset="0%"  stop-color="#ffe88a"/>
+        <stop offset="38%" stop-color="#ffc94d"/>
+        <stop offset="72%" stop-color="#ff9f1c"/>
+        <stop offset="100%" stop-color="#f25c05"/>
+      </radialGradient>
+      <radialGradient id="mangoBlush" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ff5e3a" stop-opacity=".55"/>
+        <stop offset="100%" stop-color="#ff5e3a" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="leafGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0%" stop-color="#1f7a33"/>
+        <stop offset="100%" stop-color="#7ddf64"/>
+      </linearGradient>
+      <radialGradient id="greenMangoBody" cx="38%" cy="32%" r="85%">
+        <stop offset="0%"  stop-color="#d9f99d"/>
+        <stop offset="45%" stop-color="#a3e635"/>
+        <stop offset="100%" stop-color="#3f9142"/>
+      </radialGradient>
+
+      <symbol id="mango" viewBox="0 0 200 230">
+        <path d="M104 36 q 0 -18 12 -28" fill="none" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round"/>
+        <path d="M106 34 C 122 8 158 2 176 12 C 168 38 138 52 110 44 Z" fill="url(#leafGrad)"/>
+        <path d="M110 30 C 154 34 182 70 184 116 C 186 166 156 208 104 216 C 54 224 18 188 16 138 C 14 84 58 26 110 30 Z" fill="url(#mangoBody)"/>
+        <ellipse cx="144" cy="82" rx="34" ry="44" fill="url(#mangoBlush)" transform="rotate(14 144 82)"/>
+        <ellipse cx="62" cy="100" rx="24" ry="46" fill="#ffffff" opacity=".28" transform="rotate(-20 62 100)"/>
+      </symbol>
+
+      <symbol id="mangoGreen" viewBox="0 0 200 230">
+        <path d="M104 36 q 0 -18 12 -28" fill="none" stroke="#5b7a2b" stroke-width="7" stroke-linecap="round"/>
+        <path d="M106 34 C 122 8 158 2 176 12 C 168 38 138 52 110 44 Z" fill="url(#leafGrad)"/>
+        <path d="M110 30 C 154 34 182 70 184 116 C 186 166 156 208 104 216 C 54 224 18 188 16 138 C 14 84 58 26 110 30 Z" fill="url(#greenMangoBody)"/>
+        <ellipse cx="62" cy="100" rx="24" ry="46" fill="#ffffff" opacity=".25" transform="rotate(-20 62 100)"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ══════════ LOADER ══════════ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <img class="loader-mango" src="logo.svg" alt="" width="92" height="106" />
+      <div class="loader-brand">
+        <span>A</span><span>S</span><span>I</span><span>F</span>
+        <span class="sp">&nbsp;</span>
+        <span>F</span><span>A</span><span>R</span><span>M</span><span>S</span>
+      </div>
+      <div class="loader-bar"><i></i></div>
+    </div>
+  </div>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner container">
+      <a href="#home" class="brand">
+        <img class="brand-mango" src="logo.svg" alt="Asif Farms logo" width="38" height="44" />
+        <span class="brand-text">Asif<em>Farms</em></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#varieties">Varieties</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="https://wa.me/923488255345?text=Hello%20Asif%20Farms!%20I'd%20like%20to%20order%20premium%20mangoes." class="btn btn-nav" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" class="wa-icon"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.6.2-.8l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9 14.8 14.8 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+        Order Now
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grain"></div>
+    </div>
+
+    <!-- floating mangoes -->
+    <div class="hero-floats" aria-hidden="true">
+      <svg class="float-mango fm-1" data-depth="40" viewBox="0 0 200 230"><use href="#mango"/></svg>
+      <svg class="float-mango fm-2" data-depth="-25" viewBox="0 0 200 230"><use href="#mangoGreen"/></svg>
+      <svg class="float-mango fm-3" data-depth="60" viewBox="0 0 200 230"><use href="#mango"/></svg>
+      <svg class="float-leaf fl-1" data-depth="-45" viewBox="0 0 100 60"><path d="M4 50 C 20 8 70 0 96 8 C 84 44 38 62 4 50 Z" fill="url(#leafGrad)"/></svg>
+      <svg class="float-leaf fl-2" data-depth="30" viewBox="0 0 100 60"><path d="M4 50 C 20 8 70 0 96 8 C 84 44 38 62 4 50 Z" fill="url(#leafGrad)"/></svg>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow split-up"><span>🥭 Est. 2005 · 100% Organic Orchards</span></div>
+        <h1 class="hero-title">
+          <span class="line"><span class="word">Taste</span> <span class="word">the</span></span>
+          <span class="line"><span class="word grad-text">King</span> <span class="word">of</span> <span class="word grad-text">Fruits</span></span>
+        </h1>
+        <p class="hero-sub split-up">
+          Sun-ripened on century-old trees, hand-picked at dawn, and delivered
+          to your door within 48 hours. This is mango the way nature intended —
+          <strong>pure, golden, unforgettable.</strong>
+        </p>
+        <div class="hero-cta split-up">
+          <a href="https://wa.me/923488255345?text=Hello%20Asif%20Farms!%20I'd%20like%20to%20order%20premium%20mangoes." class="btn btn-primary magnetic" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="wa-icon"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.6.2-.8l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9 14.8 14.8 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+            Order on WhatsApp
+          </a>
+          <a href="#varieties" class="btn btn-ghost magnetic">Explore Varieties ↓</a>
+        </div>
+        <div class="hero-badges split-up">
+          <div class="badge-pill">⭐ 4.9 / 5 from 2,300+ orders</div>
+          <div class="badge-pill">🚚 48-hr farm-to-door</div>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="heroVisual">
+        <div class="hero-card glass tilt-3d">
+          <svg class="hero-mango" viewBox="0 0 200 230"><use href="#mango"/></svg>
+          <div class="hero-card-shine"></div>
+          <div class="hero-tag glass-tag t-1">👑 Sindhri Royale</div>
+          <div class="hero-tag glass-tag t-2">100% Organic</div>
+          <div class="hero-tag glass-tag t-3">Hand-picked at dawn</div>
+        </div>
+        <div class="hero-ring" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span class="mouse"><i></i></span>
+      <span class="hint-text">scroll</span>
+    </a>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>100% Organic</span><i>✦</i><span>Hand-Picked at Dawn</span><i>✦</i><span>Zero Chemicals</span><i>✦</i><span>Farm to Door in 48 Hours</span><i>✦</i><span>Est. 2005</span><i>✦</i>
+      <span>100% Organic</span><i>✦</i><span>Hand-Picked at Dawn</span><i>✦</i><span>Zero Chemicals</span><i>✦</i><span>Farm to Door in 48 Hours</span><i>✦</i><span>Est. 2005</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" data-reveal="left">
+          <div class="about-frame">
+            <div class="about-art">
+              <svg class="about-mango am-1" viewBox="0 0 200 230"><use href="#mango"/></svg>
+              <svg class="about-mango am-2" viewBox="0 0 200 230"><use href="#mangoGreen"/></svg>
+              <svg class="about-mango am-3" viewBox="0 0 200 230"><use href="#mango"/></svg>
+            </div>
+            <div class="about-chip glass-tag">🌿 Chemical-free since day one</div>
+          </div>
+          <div class="about-frame-shadow" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-copy">
+          <p class="section-eyebrow" data-reveal="up">Our Story</p>
+          <h2 class="section-title" data-reveal="up">Two decades of <span class="grad-text">golden obsession</span></h2>
+          <p data-reveal="up">
+            In 2005, Haji Asif planted his first orchard in the sun-drenched mango belt of Rahim Yar Khan,
+            with one stubborn rule: <strong>no shortcuts, ever.</strong> No chemical ripening, no cold-storage
+            compromise, no fruit picked before its moment.
+          </p>
+          <p data-reveal="up">
+            Today his family walks the same rows of trees — testing sugar levels by hand,
+            wrapping each mango in tissue, and shipping it the very morning it's picked.
+            The result is fruit so fragrant it perfumes the room before you open the box.
+          </p>
+          <div class="stats" data-reveal="up">
+            <div class="stat">
+              <span class="stat-num" data-count="21">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years of farming</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="12000">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Happy customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span>
+              <span class="stat-label">Organic, always</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ VARIETIES ══════════ -->
+  <section class="section varieties" id="varieties">
+    <div class="container">
+      <p class="section-eyebrow center" data-reveal="up">The Collection</p>
+      <h2 class="section-title center" data-reveal="up">Our <span class="grad-text">Signature Varieties</span></h2>
+      <p class="section-sub center" data-reveal="up">Three legends of the orchard. Each picked at peak ripeness, each with a character of its own.</p>
+
+      <div class="variety-grid">
+        <!-- Card 1 -->
+        <article class="variety-card tilt" data-reveal="up" data-delay="0">
+          <div class="vc-media grad-sunrise">
+            <svg class="vc-mango" viewBox="0 0 200 230"><use href="#mango"/></svg>
+            <span class="vc-ribbon">Best Seller</span>
+          </div>
+          <div class="vc-body">
+            <div class="vc-head">
+              <h3>Sindhri Royale</h3>
+              <span class="vc-price">Rs 2,400<small>/dozen</small></span>
+            </div>
+            <p class="vc-desc">The crown jewel. Huge, golden, and honey-sweet with a silk-smooth, fiberless flesh that melts on the tongue.</p>
+            <button class="vc-toggle" aria-expanded="false">Tasting notes <i>＋</i></button>
+            <div class="vc-details">
+              <ul>
+                <li><strong>Flavour</strong> Honey, apricot, vanilla blossom</li>
+                <li><strong>Texture</strong> Buttery, completely fiberless</li>
+                <li><strong>Season</strong> May – late June</li>
+                <li><strong>Best for</strong> Eating chilled, royal gifting</li>
+              </ul>
+            </div>
+            <a class="btn btn-card" href="https://wa.me/923488255345?text=I'd%20like%20to%20order%20Sindhri%20Royale%20mangoes%20(Rs%202,400%2Fdozen)." target="_blank" rel="noopener">Order Sindhri</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="variety-card tilt featured" data-reveal="up" data-delay="120">
+          <div class="vc-media grad-gold">
+            <svg class="vc-mango" viewBox="0 0 200 230"><use href="#mango"/></svg>
+            <span class="vc-ribbon ribbon-dark">Connoisseur's Pick</span>
+          </div>
+          <div class="vc-body">
+            <div class="vc-head">
+              <h3>Chaunsa Reserve</h3>
+              <span class="vc-price">Rs 2,900<small>/dozen</small></span>
+            </div>
+            <p class="vc-desc">Intensely aromatic with a nectar-like sweetness — the variety emperors fought over, from our oldest trees.</p>
+            <button class="vc-toggle" aria-expanded="false">Tasting notes <i>＋</i></button>
+            <div class="vc-details">
+              <ul>
+                <li><strong>Flavour</strong> Caramel, saffron, wild honey</li>
+                <li><strong>Texture</strong> Juicy, dense, luxuriously soft</li>
+                <li><strong>Season</strong> June – August</li>
+                <li><strong>Best for</strong> Shakes, desserts, pure indulgence</li>
+              </ul>
+            </div>
+            <a class="btn btn-card" href="https://wa.me/923488255345?text=I'd%20like%20to%20order%20Chaunsa%20Reserve%20mangoes%20(Rs%202,900%2Fdozen)." target="_blank" rel="noopener">Order Chaunsa</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="variety-card tilt" data-reveal="up" data-delay="240">
+          <div class="vc-media grad-orchard">
+            <svg class="vc-mango" viewBox="0 0 200 230"><use href="#mangoGreen"/></svg>
+            <span class="vc-ribbon ribbon-green">Limited Harvest</span>
+          </div>
+          <div class="vc-body">
+            <div class="vc-head">
+              <h3>Anwar Ratol</h3>
+              <span class="vc-price">Rs 3,200<small>/dozen</small></span>
+            </div>
+            <p class="vc-desc">Small in size, legendary in flavour. A rare, perfumed delicacy our regulars reserve months in advance.</p>
+            <button class="vc-toggle" aria-expanded="false">Tasting notes <i>＋</i></button>
+            <div class="vc-details">
+              <ul>
+                <li><strong>Flavour</strong> Rose, butterscotch, citrus zest</li>
+                <li><strong>Texture</strong> Velvety with intense aroma</li>
+                <li><strong>Season</strong> Late June – July</li>
+                <li><strong>Best for</strong> True connoisseurs, gifting</li>
+              </ul>
+            </div>
+            <a class="btn btn-card" href="https://wa.me/923488255345?text=I'd%20like%20to%20order%20Anwar%20Ratol%20mangoes%20(Rs%203,200%2Fdozen)." target="_blank" rel="noopener">Order Anwar Ratol</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ WHY US ══════════ -->
+  <section class="section why-us" id="why-us">
+    <div class="why-bg" aria-hidden="true"></div>
+    <div class="container">
+      <p class="section-eyebrow center light" data-reveal="up">The Asif Promise</p>
+      <h2 class="section-title center light" data-reveal="up">Why the discerning <span class="grad-text-warm">choose us</span></h2>
+
+      <div class="features-grid">
+        <div class="feature glass-dark" data-reveal="up" data-delay="0">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/></svg></div>
+          <h3>Truly Organic</h3>
+          <p>Zero pesticides, zero calcium carbide, zero wax. Certified orchards nourished only by river silt and sunshine.</p>
+        </div>
+        <div class="feature glass-dark" data-reveal="up" data-delay="100">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 9.1 9.1 2 12l7.1 2.9L12 22l2.9-7.1L22 12l-7.1-2.9z"/></svg></div>
+          <h3>Hand-Graded</h3>
+          <p>Every single fruit is weighed, scent-tested and sugar-checked by our master graders. Only the top 8% ships.</p>
+        </div>
+        <div class="feature glass-dark" data-reveal="up" data-delay="200">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h13v9h2.5l2.5 3.5V19h-2a3 3 0 0 1-6 0H9a3 3 0 0 1-6 0H2V6a2 2 0 0 1 1-2zm15 11v2.2A1.8 1.8 0 1 0 19.8 19H21v-1.6L19.2 15zM6 17.2A1.8 1.8 0 1 0 7.8 19 1.8 1.8 0 0 0 6 17.2z"/></svg></div>
+          <h3>48-Hour Delivery</h3>
+          <p>Picked at dawn, packed by noon, at your door within two days — cushioned in breathable artisan crates.</p>
+        </div>
+        <div class="feature glass-dark" data-reveal="up" data-delay="300">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-8-5.3-8-11a4.6 4.6 0 0 1 8-3.1A4.6 4.6 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg></div>
+          <h3>Loved by 12,000+</h3>
+          <p>Families across the country trust us for weddings, Eid gifts and the simple joy of a perfect summer mango.</p>
+        </div>
+        <div class="feature glass-dark" data-reveal="up" data-delay="400">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5zm-2 14-4-4 1.41-1.41L10 12.17l6.59-6.58L18 7z"/></svg></div>
+          <h3>Ripeness Guarantee</h3>
+          <p>Not perfect on arrival? We replace the entire box, no questions asked. That's how sure we are.</p>
+        </div>
+        <div class="feature glass-dark" data-reveal="up" data-delay="500">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 6h-2.18A3 3 0 0 0 18 5a3 3 0 0 0-3-3 3.4 3.4 0 0 0-3 1.8A3.4 3.4 0 0 0 9 2 3 3 0 0 0 6 5a3 3 0 0 0 .18 1H4a2 2 0 0 0-2 2v2h20V8a2 2 0 0 0-2-2zM4 20a2 2 0 0 0 2 2h5V12H2v6zm9 2h5a2 2 0 0 0 2-2v-8h-9z"/></svg></div>
+          <h3>Royal Gift Boxes</h3>
+          <p>Signature gold-foil crates with handwritten notes — the most delicious gift you can send this season.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ GALLERY ══════════ -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow center" data-reveal="up">From the Orchard</p>
+      <h2 class="section-title center" data-reveal="up">A glimpse of <span class="grad-text">golden hour</span></h2>
+
+      <div class="gallery-grid">
+        <figure class="g-item grad-sunrise" data-reveal="zoom" data-delay="0" data-caption="Dawn harvest — the first pick of Sindhri season">
+          <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=900&q=80" alt="Ripe mangoes hanging on the tree at dawn" loading="lazy" />
+          <figcaption><span>Dawn Harvest</span></figcaption>
+        </figure>
+        <figure class="g-item grad-orchard" data-reveal="zoom" data-delay="80" data-caption="120 acres of heritage orchards in Rahim Yar Khan">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Golden hour over the orchard fields" loading="lazy" />
+          <figcaption><span>The Orchards</span></figcaption>
+        </figure>
+        <figure class="g-item grad-gold" data-reveal="zoom" data-delay="160" data-caption="Hand-graded — only the top 8% makes the cut">
+          <img src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=900&q=80" alt="Freshly cut mango on the grading table" loading="lazy" />
+          <figcaption><span>The Grading Table</span></figcaption>
+        </figure>
+        <figure class="g-item grad-leaf" data-reveal="zoom" data-delay="240" data-caption="Anwar Ratol ripening slowly under shade nets">
+          <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=900&q=80" alt="Mangoes ripening in the shade" loading="lazy" />
+          <figcaption><span>Slow Ripening</span></figcaption>
+        </figure>
+        <figure class="g-item grad-dusk" data-reveal="zoom" data-delay="320" data-caption="Signature gold-foil gift crates, packed by hand">
+          <img src="https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&fit=crop&w=900&q=80" alt="Bowl of golden mangoes ready for gifting" loading="lazy" />
+          <figcaption><span>Royal Gift Crates</span></figcaption>
+        </figure>
+        <figure class="g-item grad-honey" data-reveal="zoom" data-delay="400" data-caption="Chaunsa Reserve — nectar of our oldest trees">
+          <img src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=900&q=80" alt="Golden-red Chaunsa mangoes piled high" loading="lazy" />
+          <figcaption><span>Chaunsa Reserve</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+      <button class="lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+      <div class="lb-stage" id="lbStage"></div>
+      <button class="lb-next" id="lbNext" aria-label="Next">›</button>
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+  </section>
+
+  <!-- ══════════ TESTIMONIALS ══════════ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow center" data-reveal="up">Word of Mouth</p>
+      <h2 class="section-title center" data-reveal="up">Loved, devoured, <span class="grad-text">reordered</span></h2>
+
+      <div class="slider" id="slider" data-reveal="up">
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide">
+            <div class="t-card glass">
+              <div class="t-stars">★★★★★</div>
+              <p>"I've eaten mangoes for fifty years and never tasted anything like their Chaunsa Reserve. The box perfumed my entire dining room. This is fruit as an art form."</p>
+              <div class="t-author">
+                <span class="t-avatar grad-sunrise">SK</span>
+                <div><strong>Sara Khan</strong><em>Karachi · ordered 6 times</em></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="t-card glass">
+              <div class="t-stars">★★★★★</div>
+              <p>"Sent the Royal Gift Box to a client in Lahore. He called me twenty minutes after delivery just to say thank you. Asif Farms made me look very, very good."</p>
+              <div class="t-author">
+                <span class="t-avatar grad-gold">AR</span>
+                <div><strong>Ahmed Raza</strong><em>Islamabad · corporate gifting</em></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="t-card glass">
+              <div class="t-stars">★★★★★</div>
+              <p>"As someone allergic to chemically ripened fruit, finding Asif Farms changed my summers. Genuinely organic, perfectly ripe, and the WhatsApp ordering takes thirty seconds."</p>
+              <div class="t-author">
+                <span class="t-avatar grad-orchard">MF</span>
+                <div><strong>Dr. Maliha Farooq</strong><em>Lahore · subscriber</em></div>
+              </div>
+            </div>
+          </div>
+          <div class="slide">
+            <div class="t-card glass">
+              <div class="t-stars">★★★★★</div>
+              <p>"The Anwar Ratol sold out before I could reorder — now I book the whole season in advance. My kids refuse supermarket mangoes entirely. Ruined, in the best way."</p>
+              <div class="t-author">
+                <span class="t-avatar grad-dusk">HJ</span>
+                <div><strong>Hassan Javed</strong><em>Multan · season subscriber</em></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="section-eyebrow center" data-reveal="up">Get in Touch</p>
+      <h2 class="section-title center" data-reveal="up">Reserve your <span class="grad-text">harvest</span></h2>
+      <p class="section-sub center" data-reveal="up">Tell us what you'd love and we'll confirm your order on WhatsApp within the hour.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form glass" id="orderForm" data-reveal="left" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Your name</label>
+              <input id="fName" name="name" type="text" placeholder="e.g. Sara Khan" required />
+            </div>
+            <div class="field">
+              <label for="fPhone">Phone / WhatsApp</label>
+              <input id="fPhone" name="phone" type="tel" placeholder="+92 3xx xxxxxxx" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fVariety">Variety</label>
+              <select id="fVariety" name="variety">
+                <option>Sindhri Royale — Rs 2,400/dz</option>
+                <option>Chaunsa Reserve — Rs 2,900/dz</option>
+                <option>Anwar Ratol — Rs 3,200/dz</option>
+                <option>Mixed Royal Gift Box</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fQty">Quantity (dozens)</label>
+              <input id="fQty" name="qty" type="number" min="1" value="2" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="fMsg">Anything else?</label>
+            <textarea id="fMsg" name="message" rows="3" placeholder="Delivery city, gift note, preferred date…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full magnetic">
+            <svg viewBox="0 0 24 24" class="wa-icon"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.6.2-.8l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9 14.8 14.8 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+            Send Order via WhatsApp
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+
+        <div class="contact-side">
+          <div class="map-card" data-reveal="right">
+            <div class="map-placeholder">
+              <div class="map-grid-lines"></div>
+              <div class="map-pin">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/></svg>
+              </div>
+              <span class="map-label">Asif Farms Orchards · Rahim Yar Khan, Punjab</span>
+            </div>
+          </div>
+          <div class="contact-cards" data-reveal="right" data-delay="120">
+            <a class="c-card glass" href="https://wa.me/923488255345" target="_blank" rel="noopener">
+              <span class="c-ico grad-orchard">📱</span>
+              <div><strong>WhatsApp</strong><em>+92 348 8255345</em></div>
+            </a>
+            <a class="c-card glass" href="mailto:orders@asiffarms.com">
+              <span class="c-ico grad-sunrise">✉️</span>
+              <div><strong>Email</strong><em>orders@asiffarms.com</em></div>
+            </a>
+            <div class="c-card glass">
+              <span class="c-ico grad-gold">🕘</span>
+              <div><strong>Harvest hours</strong><em>Mon – Sat · 8am – 8pm</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 80 C 360 0 1080 0 1440 80 Z" fill="currentColor"/></svg>
+    </div>
+    <div class="container footer-grid">
+      <div class="f-brand">
+        <a href="#home" class="brand light">
+          <img class="brand-mango" src="logo.svg" alt="Asif Farms logo" width="38" height="44" />
+          <span class="brand-text">Asif<em>Farms</em></span>
+        </a>
+        <p>Two decades of organic orchards in Rahim Yar Khan. We grow patience — mangoes are just the proof.</p>
+        <div class="socials">
+          <a href="https://instagram.com/asiffarms" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1a6.6 6.6 0 0 1 2.2.4 4.6 4.6 0 0 1 2.6 2.6 6.6 6.6 0 0 1 .4 2.2c.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9a6.6 6.6 0 0 1-.4 2.2 4.6 4.6 0 0 1-2.6 2.6 6.6 6.6 0 0 1-2.2.4c-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1a6.6 6.6 0 0 1-2.2-.4 4.6 4.6 0 0 1-2.6-2.6 6.6 6.6 0 0 1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9a6.6 6.6 0 0 1 .4-2.2 4.6 4.6 0 0 1 2.6-2.6 6.6 6.6 0 0 1 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7A5.1 5.1 0 1 0 17.1 12 5.1 5.1 0 0 0 12 6.9zm0 8.4A3.3 3.3 0 1 1 15.3 12 3.3 3.3 0 0 1 12 15.3zm6.5-8.6a1.2 1.2 0 1 1-1.2-1.2 1.2 1.2 0 0 1 1.2 1.2z"/></svg></a>
+          <a href="https://facebook.com/asiffarms" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9a15 15 0 0 1 2.2.2v2.5h-1.3a1.4 1.4 0 0 0-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://youtube.com/@asiffarms" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 7.2a3 3 0 0 0-2.1-2.2C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.5A3 3 0 0 0 .5 7.2 31.7 31.7 0 0 0 0 12a31.7 31.7 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.7 31.7 0 0 0 24 12a31.7 31.7 0 0 0-.5-4.8zM9.5 15.6V8.4L15.8 12z"/></svg></a>
+          <a href="https://tiktok.com/@asiffarms" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.6 7.3a5.4 5.4 0 0 1-3.4-1.2 5.4 5.4 0 0 1-2-3.1h-3.2v12.4a2.9 2.9 0 1 1-2.9-2.9 3 3 0 0 1 .9.1V9.4a6.2 6.2 0 0 0-.9-.1 6.1 6.1 0 1 0 6.1 6.1V9.7a8.5 8.5 0 0 0 5.4 1.9z"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Explore</h4>
+        <a href="#about">Our Story</a>
+        <a href="#varieties">Varieties</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+      </div>
+      <div class="f-col">
+        <h4>Varieties</h4>
+        <a href="#varieties">Sindhri Royale</a>
+        <a href="#varieties">Chaunsa Reserve</a>
+        <a href="#varieties">Anwar Ratol</a>
+        <a href="#varieties">Royal Gift Box</a>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <a href="https://wa.me/923488255345">+92 348 8255345</a>
+        <a href="mailto:orders@asiffarms.com">orders@asiffarms.com</a>
+        <span>Rahim Yar Khan, Punjab</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Asif Farms. Grown with patience, shipped with pride. 🥭</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- floating WhatsApp -->
+  <a href="https://wa.me/923488255345?text=Hello%20Asif%20Farms!" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.6.2-.8l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1.1 2.7 11.4 11.4 0 0 0 4.4 3.9 14.8 14.8 0 0 0 1.5.5 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
